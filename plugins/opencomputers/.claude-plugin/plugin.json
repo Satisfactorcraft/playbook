@@ -1,0 +1,8 @@
+{
+  "name": "opencomputers",
+  "description": "OpenComputers (Minecraft) Lua, dashboard design and error triage skills.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Jan"
+  }
+}

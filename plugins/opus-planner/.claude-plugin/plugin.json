@@ -1,0 +1,1 @@
+{ "name": "opus-planner", "description": "Opus writes one plan file for a big task; Sonnet executes it step by step with Haiku agents doing the chores.", "version": "0.1.0", "author": { "name": "Jan" } }

@@ -1,0 +1,1 @@
+{ "name": "memory-vault", "description": "Obsidian-style memory vault: loads MEMORY.md at session start and adds /remember to save one note per fact.", "version": "0.1.0", "author": { "name": "Jan" } }

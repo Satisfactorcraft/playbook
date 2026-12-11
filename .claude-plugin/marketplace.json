@@ -1,0 +1,77 @@
+{
+  "name": "playbook",
+  "owner": {
+    "name": "Jan"
+  },
+  "metadata": {
+    "description": "playbook: a growing collection of Claude Code skills, grouped into plugins."
+  },
+  "plugins": [
+    {
+      "name": "dev-tools",
+      "source": "./plugins/dev-tools",
+      "description": "Bug hunting, codebase docs, commit/PR messages, changelogs and README writing.",
+      "category": "development"
+    },
+    {
+      "name": "writing",
+      "source": "./plugins/writing",
+      "description": "Skills for editing and improving prose.",
+      "category": "writing"
+    },
+    {
+      "name": "design",
+      "source": "./plugins/design",
+      "description": "Skills for UI design and polish.",
+      "category": "design"
+    },
+    {
+      "name": "opencomputers",
+      "source": "./plugins/opencomputers",
+      "description": "OpenComputers (Minecraft) Lua, dashboard design and error triage skills.",
+      "category": "gaming"
+    },
+    {
+      "name": "haiku-delegate",
+      "source": "./plugins/haiku-delegate",
+      "description": "Easy work goes to parallel Haiku agents; your chat model does the rest.",
+      "category": "workflow"
+    },
+    {
+      "name": "tiered-models",
+      "source": "./plugins/tiered-models",
+      "description": "Sonnet main chat, Haiku agents for easy work, Opus advisor on demand with an escalation rule. Adds /tier.",
+      "category": "workflow"
+    },
+    {
+      "name": "opus-planner",
+      "source": "./plugins/opus-planner",
+      "description": "Opus writes PLAN.md once; Sonnet executes it with Haiku agents. Adds /plan-big.",
+      "category": "workflow"
+    },
+    {
+      "name": "review-board",
+      "source": "./plugins/review-board",
+      "description": "Parallel security, performance and readability reviewers plus a merge agent. Adds /review-board.",
+      "category": "development"
+    },
+    {
+      "name": "research-crew",
+      "source": "./plugins/research-crew",
+      "description": "Parallel Haiku web researchers and a Sonnet synthesis. Adds /research.",
+      "category": "research"
+    },
+    {
+      "name": "safe-mode",
+      "source": "./plugins/safe-mode",
+      "description": "Hooks that block rm -rf, force-push and .env edits, and require a check after code changes.",
+      "category": "safety"
+    },
+    {
+      "name": "memory-vault",
+      "source": "./plugins/memory-vault",
+      "description": "Loads your memory vault index at session start and adds /remember.",
+      "category": "productivity"
+    }
+  ]
+}

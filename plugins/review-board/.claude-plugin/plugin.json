@@ -1,0 +1,1 @@
+{ "name": "review-board", "description": "Several read-only reviewers each check a change through one lens in parallel; a merge agent combines their findings.", "version": "0.1.0", "author": { "name": "Jan" } }

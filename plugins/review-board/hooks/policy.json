@@ -1,0 +1,1 @@
+{"hookSpecificOutput": {"hookEventName": "SessionStart", "additionalContext": "Review board (review-board plugin). For a thorough review use /review-board: the security, performance and readability reviewers run in parallel and review-merger combines them. Reviewers never edit files."}}

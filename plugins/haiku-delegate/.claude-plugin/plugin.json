@@ -1,0 +1,1 @@
+{ "name": "haiku-delegate", "description": "Hands easy work (search, reading, test runs, web lookups, mechanical edits) to several parallel Haiku agents; your chat model does the rest.", "version": "0.1.0", "author": { "name": "Jan" } }

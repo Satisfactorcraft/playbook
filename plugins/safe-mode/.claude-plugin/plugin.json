@@ -1,0 +1,1 @@
+{ "name": "safe-mode", "description": "Hooks that block rm -rf, force-push and edits to .env files, and stop Claude from finishing code changes without running a check.", "version": "0.1.0", "author": { "name": "Jan" } }

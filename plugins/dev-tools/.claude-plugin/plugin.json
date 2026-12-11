@@ -1,0 +1,8 @@
+{
+  "name": "dev-tools",
+  "description": "Bug hunting, codebase docs, commit/PR messages, changelogs and README writing.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Jan"
+  }
+}

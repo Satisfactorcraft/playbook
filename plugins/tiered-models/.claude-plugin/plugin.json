@@ -1,0 +1,8 @@
+{
+  "name": "tiered-models",
+  "description": "Sonnet main chat, Haiku agents for easy work, Opus advisor on demand with an escalation rule. Adds /tier.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Jan"
+  }
+}
