@@ -1,0 +1,8 @@
+{
+  "name": "onboarding",
+  "description": "Set up new repos and explain unfamiliar codebases.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Jan"
+  }
+}
