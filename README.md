@@ -16,6 +16,10 @@ Or push the folder to GitHub and use `claude plugin marketplace add <owner>/play
 | Plugin | What it gives you |
 |---|---|
 | `dev-tools` | Skills: bug-hunter, codedocs, commit-pr, changelog, readme-writer |
+| `testing` | Skills: test-writer, flaky-test-hunter |
+| `debugging` | Skills: debug-error, ci-fixer |
+| `maintenance` | Skills: dep-upgrade, safe-refactor |
+| `onboarding` | Skills: project-setup, explain-codebase |
 | `writing` | Skill: humanizer |
 | `design` | Skill: unslop |
 | `opencomputers` | Skills: oc-design, opencomputers-lua, oc-lua-debug |

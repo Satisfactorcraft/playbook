@@ -1,0 +1,8 @@
+{
+  "name": "debugging",
+  "description": "Narrow down errors and stack traces systematically, and fix failing CI runs.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Jan"
+  }
+}

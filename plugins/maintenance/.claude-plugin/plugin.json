@@ -1,0 +1,8 @@
+{
+  "name": "maintenance",
+  "description": "Upgrade dependencies safely and refactor without changing behavior.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Jan"
+  }
+}

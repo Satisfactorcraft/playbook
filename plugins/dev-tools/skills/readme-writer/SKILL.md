@@ -1,6 +1,6 @@
 ---
 name: readme-writer
-description: Write or improve a README from the real project: what it is, how to install, run and test it. Use when the user asks for a README or says the docs are missing or outdated.
+description: "Write or improve a README from the real project: what it is, how to install, run and test it. Use when the user asks for a README or says the docs are missing or outdated."
 ---
 
 # README writer

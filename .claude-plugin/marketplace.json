@@ -72,6 +72,30 @@
       "source": "./plugins/memory-vault",
       "description": "Loads your memory vault index at session start and adds /remember.",
       "category": "productivity"
+    },
+    {
+      "name": "testing",
+      "source": "./plugins/testing",
+      "description": "Write tests in the project's own style and track down flaky tests.",
+      "category": "development"
+    },
+    {
+      "name": "debugging",
+      "source": "./plugins/debugging",
+      "description": "Narrow down errors and stack traces systematically, and fix failing CI runs.",
+      "category": "development"
+    },
+    {
+      "name": "maintenance",
+      "source": "./plugins/maintenance",
+      "description": "Upgrade dependencies safely and refactor without changing behavior.",
+      "category": "development"
+    },
+    {
+      "name": "onboarding",
+      "source": "./plugins/onboarding",
+      "description": "Set up new repos and explain unfamiliar codebases.",
+      "category": "development"
     }
   ]
 }
